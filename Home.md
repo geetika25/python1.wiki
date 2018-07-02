@@ -1,2 +1,2 @@
 ## welcome to my python first program
-*  print ****hello world! to console
+*  print hello world! to console
